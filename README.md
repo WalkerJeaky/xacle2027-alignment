@@ -22,14 +22,14 @@ Run commands from the repository root unless indicated otherwise. The following 
 
 ### 2. Install the dependencies
 
-The reference scoring environment uses Python 3.11, PyTorch 2.7.1, torchvision 0.22.1, and torchaudio 2.7.1 with CUDA 11.8. Install matching PyTorch wheels first, then install the pinned scoring dependencies.
+The reference scoring environment uses Python 3.9, PyTorch 2.7.1, torchvision 0.22.1, and torchaudio 2.7.1 with CUDA 11.8. Install matching PyTorch wheels first, then install the pinned scoring dependencies.
 
 ~~~sh
 python -m pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu118
 python -m pip install -r requirements.txt
 ~~~
 
-PE-A-Frame uses a separate environment with the same PyTorch and torchvision wheel versions and *requirements-pe.txt*. In the commands below, replace *PE_PYTHON* with that environment's Python executable. The tested PE environment used Python 3.9. The first asset/setup command writes the baseline configuration and downloads the four external audio encoder snapshots. The M2D-CLAP text encoder may download its tokenizer on first use.
+PE-A-Frame uses a separate environment with the same PyTorch and torchvision wheel versions and *requirements-pe.txt*. In the commands below, replace *PE_PYTHON* with that environment's Python executable. The tested PE environment used Python 3.11. The first asset/setup command writes the baseline configuration and downloads the four external audio encoder snapshots. The M2D-CLAP text encoder may download its tokenizer on first use.
 
 ### 3. Prepare features and RELATE supervision
 
