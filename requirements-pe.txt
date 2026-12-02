@@ -1,0 +1,5 @@
+transformers==5.24.1
+numpy==2.0.0
+scipy==1.16.0
+pandas==2.3.3
+soundfile==0.14.0

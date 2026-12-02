@@ -1,0 +1,17 @@
+/baseline/
+/results/
+/RELATE/
+/XACLE2027_evaluation_dataset/
+.env
+.venv*/
+.pe-env/
+__pycache__/
+*.pyc
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.wav
+*.zip
+*.log
